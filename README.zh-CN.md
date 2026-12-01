@@ -5,6 +5,11 @@
 [![CI](https://github.com/GV-megumi/dsh-subagent-route-args/actions/workflows/ci.yml/badge.svg)](https://github.com/GV-megumi/dsh-subagent-route-args/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+> **本项目已迁移。** 新地址是 **[`dsh-known-issues`](https://github.com/GV-megumi/dsh-known-issues)**。
+> 这里原有的空路由参数修复仍然保留，另外新增了完全权限会话下升级参数被拒绝的修复，
+> 两项都可以在设置页单独开关。本仓库仅作存档，不再更新。
+
+---
 > 修复模型把可选的路由参数填成 `""` 时触发的 `Error: child LLM \`provider\` must be non-empty`。
 
 DeepSeek Harness 的 `subagent`、`subagent_fork` 与 `list_subagent_models` 工具里，
