@@ -6,6 +6,12 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![DSH](https://img.shields.io/badge/DSH-0.2.x-1f6feb.svg)](https://github.com/deepseek-ai)
 
+> **This project has moved.** It is now **[`dsh-known-issues`](https://github.com/GV-megumi/dsh-known-issues)**.
+> The empty-route fix from this repository is still there, next to a fix for sandbox
+> escalation arguments that DSH rejects on a full-access session, each with its own
+> switch in Settings. This repository is kept only as an archive and is no longer updated.
+
+---
 > Fix `Error: child LLM \`provider\` must be non-empty` when a model fills optional model-route tool arguments with `""`.
 
 The `subagent`, `subagent_fork` and `list_subagent_models` tools in DeepSeek Harness declare
